@@ -117,6 +117,3 @@ The marten data were collected by camera traps in New Hampshire, USA, from 28 Ma
 
 Borchers, D., Distiller, G., Foster, R., Harmsen, B. and Milazzo, L. (2014). Continuous-time spatially explicit capture-recapture models, with an application to a jaguar camera-trap survey. *Methods in Ecology and Evolution*, 5, 656–665.
 
-## Licence
-
-MIT. See [LICENSE.md](LICENSE.md).
