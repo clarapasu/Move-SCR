@@ -1,0 +1,27 @@
+This is secr 5.4.1. For overview type ?secr
+The boundary of at least one polygon is concave east-west 
+h = 0.40 km; M = R = 10 km buffer; 587 AC points; reference area 587.0 km^2
+OU start 1: nll = 135.8832, density = 0.1447, 11.5 min
+OU start 2: nll = 135.8761, density = 0.1613, 26.5 min
+OU start 3: nll = 135.8832, density = 0.1447, 12.5 min
+RW start 1: nll = 135.8761, density = 0.1617, 0.0 min
+RW start 2: nll = 135.8761, density = 0.1617, 0.0 min
+RW start 3: nll = 135.8761, density = 0.1617, 0.0 min
+
+=== Final model comparison ===
+      model     N  SE_N density SE_density sigma2 SE_sigma2     alpha  SE_alpha
+     CT-SCR 85.91 27.47  0.1463    0.04680 0.3429   0.05123        NA        NA
+ OUMove-SCR 94.71 31.01  0.1613    0.05283 0.2648   0.06602 2.624e-10 2.321e-06
+ RWMove-SCR 94.71 31.01  0.1617    0.05295 0.2648   0.06602        NA        NA
+ HR_sd lambda0 SE_lambda0 lambda0_area   nll   AIC converged  minutes     h0
+    NA      NA         NA           NA 212.5 428.9      TRUE       NA 0.7757
+ 22462   4.732     0.8663        1.338 135.9 277.8      TRUE 26.48944     NA
+    NA   4.732     0.8663        1.338 135.9 275.8      TRUE  0.02809     NA
+  SE_h0 delta_AIC area   h   r state_buffer ac_buffer ac_spacing    OU_init
+ 0.1795     153.2  587 0.4 0.3           10        10          1       <NA>
+     NA       2.0  587 0.4 0.3           10        10          1 stationary
+     NA       0.0  587 0.4 0.3           10        10          1       <NA>
+
+nll OU = 135.8761, nll RW = 135.8761
+OK: OU nll <= RW nll
+LRT of alpha = 0: LR = 0.000, p = 0.500 (boundary: 0.5 * chi2_1)

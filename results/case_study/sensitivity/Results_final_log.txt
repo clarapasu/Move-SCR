@@ -1,0 +1,63 @@
+This is secr 5.4.1. For overview type ?secr
+The boundary of at least one polygon is concave east-west 
+[22:10:36] Activity-centre mesh: 587 points, area 587.0 km2
+[22:10:36] STEP 1: RW, h = 0.50
+[22:10:38]   step1 RW start 1: nll = 134.5806, density = 0.1550, 0.0 min
+[22:10:39]   step1 RW start 2: nll = 134.5806, density = 0.1550, 0.0 min
+[22:10:39]   step1 RW start 3: nll = 134.5806, density = 0.1550, 0.0 min
+[22:10:40]   step1 RW start 4: nll = 134.5806, density = 0.1550, 0.0 min
+[22:10:40] STEP 1: RW, h = 0.40
+[22:10:42]   step1 RW start 1: nll = 135.8761, density = 0.1617, 0.0 min
+[22:10:44]   step1 RW start 2: nll = 135.8761, density = 0.1617, 0.0 min
+[22:10:46]   step1 RW start 3: nll = 135.8761, density = 0.1617, 0.0 min
+[22:10:47]   step1 RW start 4: nll = 135.8761, density = 0.1617, 0.0 min
+[22:10:47] STEP 1: RW, h = 0.35
+[22:10:50]   step1 RW start 1: nll = 137.2144, density = 0.1604, 0.0 min
+[22:10:53]   step1 RW start 2: nll = 137.2144, density = 0.1604, 0.0 min
+[22:10:55]   step1 RW start 3: nll = 137.2144, density = 0.1604, 0.0 min
+[22:10:57]   step1 RW start 4: nll = 137.2144, density = 0.1604, 0.0 min
+[22:10:57] STEP 1: RW, h = 0.30
+[22:11:02]   step1 RW start 1: nll = 136.5003, density = 0.1625, 0.1 min
+[22:11:05]   step1 RW start 2: nll = 136.5003, density = 0.1625, 0.1 min
+[22:11:09]   step1 RW start 3: nll = 136.5003, density = 0.1625, 0.1 min
+[22:11:12]   step1 RW start 4: nll = 136.5003, density = 0.1625, 0.1 min
+[22:11:12] STEP 1: RW, h = 0.25
+[22:11:19]   step1 RW start 1: nll = 136.7812, density = 0.1644, 0.1 min
+[22:11:25]   step1 RW start 2: nll = 136.7812, density = 0.1644, 0.1 min
+[22:11:32]   step1 RW start 3: nll = 136.7812, density = 0.1644, 0.1 min
+[22:11:39]   step1 RW start 4: nll = 136.7812, density = 0.1644, 0.1 min
+[22:11:39] STEP 1: OU, h = 0.50
+[22:18:11]   step1 OU start 1: nll = 134.5916, density = 0.1375, 6.5 min
+[22:30:30]   step1 OU start 2: nll = 134.5806, density = 0.1547, 12.3 min
+[22:30:30] STEP 1: OU, h = 0.40
+[22:39:28]   step1 OU start 1: nll = 135.8761, density = 0.1613, 9.0 min
+[23:00:36]   step1 OU start 2: nll = 135.8761, density = 0.1613, 21.1 min
+[23:00:36] STEP 1: OU, h = 0.35
+[23:13:41]   step1 OU start 1: nll = 137.2144, density = 0.1600, 13.1 min
+[23:40:28]   step1 OU start 2: nll = 137.2144, density = 0.1600, 26.8 min
+[23:40:28] STEP 1: OU, h = 0.30
+[23:57:58]   step1 OU start 1: nll = 136.5003, density = 0.1621, 17.5 min
+[00:36:35]   step1 OU start 2: nll = 136.5003, density = 0.1621, 38.6 min
+[00:36:35] STEP 1: OU, h = 0.25
+[01:02:35]   step1 OU start 1: nll = 136.7812, density = 0.1641, 26.0 min
+[01:59:44]   step1 OU start 2: nll = 136.7812, density = 0.1641, 57.2 min
+[01:59:44] STEP 2: h chosen: RW 0.40, OU 0.40 -> h_final = 0.40 (tol = 5%)
+[01:59:44] STEP 3: OU, AC spacing = 1.50 km (263 points), h = 0.40
+[02:01:52]   density = 0.1600, nll = 135.8761, 2.1 min
+[02:01:52] STEP 3: OU, AC spacing = 0.75 km (1040 points), h = 0.40
+[02:10:18]   density = 0.1619, nll = 135.8761, 8.4 min
+[02:10:18] STEP 4: RW, b = 0.20, h = 0.40
+[02:10:19]   step4 RW start 1: nll = 139.8930, density = 0.1703, 0.0 min
+[02:10:20]   step4 RW start 2: nll = 139.8930, density = 0.1703, 0.0 min
+[02:10:22]   step4 RW start 3: nll = 139.8930, density = 0.1703, 0.0 min
+[02:10:22] STEP 4: RW, b = 0.30, h = 0.40
+[02:10:23]   step4 RW start 1: nll = 135.8761, density = 0.1617, 0.0 min
+[02:10:24]   step4 RW start 2: nll = 135.8761, density = 0.1617, 0.0 min
+[02:10:26]   step4 RW start 3: nll = 135.8761, density = 0.1617, 0.0 min
+[02:10:26] STEP 4: RW, b = 0.50, h = 0.40
+[02:10:27]   step4 RW start 1: nll = 140.5892, density = 0.1460, 0.0 min
+[02:10:28]   step4 RW start 2: nll = 140.5892, density = 0.1460, 0.0 min
+[02:10:29]   step4 RW start 3: nll = 140.5892, density = 0.1460, 0.0 min
+
+Total wall time: 4.0 h
+Chosen h_final = 0.40 -> used by Analysis_Final_Models.R

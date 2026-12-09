@@ -1,0 +1,3 @@
+nll OU = 135.8761, nll RW = 135.8761
+OK: OU nll <= RW nll
+LRT of alpha = 0: LR = 0.000, p = 0.500 (boundary: 0.5 * chi2_1)

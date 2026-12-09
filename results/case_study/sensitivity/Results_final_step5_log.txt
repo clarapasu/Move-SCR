@@ -1,0 +1,26 @@
+This is secr 5.4.1. For overview type ?secr
+The boundary of at least one polygon is concave east-west 
+[11:29:13] Activity-centre mesh: 587 points, area 587.0 km2
+[11:29:13] STEP 5: RW, M buffer = 4 km, h = 0.40
+[11:29:14]   density = 0.1617, nll = 135.8761
+[11:29:14] STEP 5: RW, M buffer = 6 km, h = 0.40
+[11:29:16]   density = 0.1617, nll = 135.8761
+[11:29:16] STEP 5: RW, M buffer = 8 km, h = 0.40
+[11:29:18]   density = 0.1617, nll = 135.8761
+[11:29:18] STEP 5: RW, M buffer = 10 km, h = 0.40
+[11:29:21]   density = 0.1617, nll = 135.8761
+[11:29:21] STEP 5: RW, M buffer = 12 km, h = 0.40
+[11:29:25]   density = 0.1617, nll = 135.8761
+[11:29:25] STEP 5: RW, M buffer = 14 km, h = 0.40
+[11:29:30]   density = 0.1617, nll = 135.8761
+[11:29:30] STEP 5: OU, R = M buffer = 6 km (291 AC points), h = 0.40
+[11:31:17]   start 1: nll = 135.9123, density = 0.1446, alpha = 0.0149, 1.8 min
+[11:34:26]   start 2: nll = 135.8761, density = 0.1611, alpha = 2.65e-10, 3.2 min
+[11:34:26] STEP 5: OU, R = M buffer = 8 km (424 AC points), h = 0.40
+[11:38:34]   start 1: nll = 135.8878, density = 0.1437, alpha = 0.00931, 4.1 min
+[11:46:14]   start 2: nll = 135.8761, density = 0.1622, alpha = 2.71e-10, 7.7 min
+[11:46:14] STEP 5: OU, R = M buffer = 12 km (772 AC points), h = 0.40
+[12:06:43]   start 1: nll = 135.8792, density = 0.1449, alpha = 0.00519, 20.5 min
+[16:18:39]   start 2: nll = 135.8761, density = 0.1616, alpha = 3.17e-10, 251.9 min
+
+Step 5 wall time: 4.8 h
