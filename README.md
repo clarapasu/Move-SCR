@@ -10,8 +10,8 @@ and its Supplementary Material: every table, figure and number in the text.
 
 | Model | Movement | Parameters |
 |---|---|---|
-| **RWMove-SCR** | random walk (discretised Brownian motion) | σ² (diffusion), λ₀ |
-| **OUMove-SCR** | Ornstein-Uhlenbeck process: attraction to an individual activity centre | σ², α (attraction), λ₀ |
+| **RWMove-SCR** | random walk (discretised Brownian motion) | σ², λ₀ |
+| **OUMove-SCR** | Ornstein-Uhlenbeck process: attraction to an individual activity centre | σ², α, λ₀ |
 
 The continuous-time SCR model of Borchers et al. (2014), CT-SCR, is also fitted for comparison.
 
