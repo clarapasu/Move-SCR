@@ -24,7 +24,7 @@ setup.R         loads the packages, compiles the C++ code, loads the functions,
 functions/      the R functions and the C++ likelihoods
 data/           the American marten camera-trap data
 case_study/     scripts for the marten case study (Section 5, Appendix C)
-simulations/    scripts for the simulation studies (Sections 3-4, Appendices A-B)
+simulations/    scripts for the simulation studies (Section 4, Appendices A-B)
 results/        saved results of the scripts
 figures/        figures of the paper
 tables/         Table C1 (LaTeX)
