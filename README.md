@@ -4,7 +4,7 @@ This repository contains the code and data that reproduce all the results of
 
 > Panchaud, C., King, R., Borchers, D. and Worthington, H. Incorporating animal movement into continuous-time spatial capture-recapture models.
 
-and its Supplementary Material.
+and its Supplementary Materials.
 
 **Move-SCR** is a spatial capture-recapture model for camera-trap data that accounts for the movement of animals between detections. The location of each individual is a continuous-time Markov chain on a grid of cells, and the individual is detected at rate λ₀ while within distance *b* of a camera. Two movement models are fitted:
 
